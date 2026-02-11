@@ -29,6 +29,6 @@ public class Giocatore implements Comparable<Giocatore> {
 
     @Override
     public int compareTo(Giocatore o) {
-        return 0;
+        return this.nickname.compareTo(o.nickname);
     }
 }
